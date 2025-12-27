@@ -1,0 +1,246 @@
+{
+  "CUST-101": [
+    {
+      "transaction_id": "TXN-101-001",
+      "date": "2024-10-15",
+      "amount": 1200,
+      "type": "deposit",
+      "method": "direct_deposit",
+      "description": "Salary - City High School",
+      "counterparty": "City High School",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-101-002",
+      "date": "2024-11-15",
+      "amount": 1200,
+      "type": "deposit",
+      "method": "direct_deposit",
+      "description": "Salary - City High School",
+      "counterparty": "City High School",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-101-003",
+      "date": "2024-12-15",
+      "amount": 1200,
+      "type": "deposit",
+      "method": "direct_deposit",
+      "description": "Salary - City High School",
+      "counterparty": "City High School",
+      "status": "completed"
+    }
+  ],
+  "CUST-102": [
+    {
+      "transaction_id": "TXN-102-001",
+      "date": "2024-10-20",
+      "amount": 15000,
+      "type": "deposit",
+      "method": "wire_in",
+      "description": "Business Revenue - Jewelry Sales",
+      "counterparty": "Wholesale Diamonds Inc",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-102-002",
+      "date": "2024-11-05",
+      "amount": 22000,
+      "type": "deposit",
+      "method": "wire_in",
+      "description": "Business Revenue - Custom Orders",
+      "counterparty": "Elite Jewelry Buyers",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-102-003",
+      "date": "2024-12-01",
+      "amount": 18000,
+      "type": "withdrawal",
+      "method": "wire_out",
+      "description": "Supplier Payment - Gold Purchase",
+      "counterparty": "Gold Suppliers International",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-102-004",
+      "date": "2024-12-10",
+      "amount": 25000,
+      "type": "deposit",
+      "method": "wire_in",
+      "description": "Business Revenue - Holiday Sales",
+      "counterparty": "Luxury Retail Partners",
+      "status": "completed"
+    }
+  ],
+  "CUST-103": [
+    {
+      "transaction_id": "TXN-103-001",
+      "date": "2024-12-20",
+      "amount": 5500,
+      "type": "deposit",
+      "method": "wire_in",
+      "description": "Trading Income",
+      "counterparty": "Brokerage Account Transfer",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-103-002",
+      "date": "2024-12-21",
+      "amount": 6200,
+      "type": "withdrawal",
+      "method": "wire_out",
+      "description": "Investment",
+      "counterparty": "Investment Platform",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-103-003",
+      "date": "2024-12-22",
+      "amount": 7100,
+      "type": "deposit",
+      "method": "wire_in",
+      "description": "Trading Income",
+      "counterparty": "Brokerage Account Transfer",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-103-004",
+      "date": "2024-12-23",
+      "amount": 8300,
+      "type": "withdrawal",
+      "method": "wire_out",
+      "description": "Investment",
+      "counterparty": "Investment Platform",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-103-005",
+      "date": "2024-12-24",
+      "amount": 5900,
+      "type": "deposit",
+      "method": "wire_in",
+      "description": "Trading Income",
+      "counterparty": "Brokerage Account Transfer",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-103-006",
+      "date": "2024-12-25",
+      "amount": 6500,
+      "type": "withdrawal",
+      "method": "wire_out",
+      "description": "Investment",
+      "counterparty": "Investment Platform",
+      "status": "completed"
+    }
+  ],
+  "CUST-104": [
+    {
+      "transaction_id": "TXN-104-001",
+      "date": "2024-11-01",
+      "amount": 500,
+      "type": "deposit",
+      "method": "mobile_deposit",
+      "description": "Part-time job payment",
+      "counterparty": "Local Coffee Shop",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-104-002",
+      "date": "2024-12-01",
+      "amount": 500,
+      "type": "deposit",
+      "method": "mobile_deposit",
+      "description": "Part-time job payment",
+      "counterparty": "Local Coffee Shop",
+      "status": "completed"
+    }
+  ],
+  "CUST-105": [
+    {
+      "transaction_id": "TXN-105-001",
+      "date": "2024-12-18",
+      "amount": 9200,
+      "type": "deposit",
+      "method": "cash",
+      "description": "Cash deposit",
+      "counterparty": "Branch 045",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-105-002",
+      "date": "2024-12-21",
+      "amount": 9500,
+      "type": "deposit",
+      "method": "cash",
+      "description": "Cash deposit",
+      "counterparty": "Branch 067",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-105-003",
+      "date": "2024-12-24",
+      "amount": 9800,
+      "type": "deposit",
+      "method": "cash",
+      "description": "Cash deposit",
+      "counterparty": "Branch 089",
+      "status": "completed"
+    }
+  ],
+  "CUST-106": [
+    {
+      "transaction_id": "TXN-106-001",
+      "date": "2024-11-20",
+      "amount": 75000,
+      "type": "deposit",
+      "method": "wire_in",
+      "description": "Import payment",
+      "counterparty": "Shenzhen Trading Co",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-106-002",
+      "date": "2024-12-15",
+      "amount": 50000,
+      "type": "withdrawal",
+      "method": "wire_out",
+      "description": "Supplier payment",
+      "counterparty": "Vietnam Exports Ltd",
+      "status": "completed"
+    }
+  ],
+  "CUST-107": [
+    {
+      "transaction_id": "TXN-107-001",
+      "date": "2023-09-15",
+      "amount": 2000,
+      "type": "deposit",
+      "method": "direct_deposit",
+      "description": "Salary",
+      "counterparty": "City Hospital",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-107-002",
+      "date": "2023-10-15",
+      "amount": 2000,
+      "type": "deposit",
+      "method": "direct_deposit",
+      "description": "Salary",
+      "counterparty": "City Hospital",
+      "status": "completed"
+    },
+    {
+      "transaction_id": "TXN-107-003",
+      "date": "2023-11-15",
+      "amount": 2000,
+      "type": "deposit",
+      "method": "direct_deposit",
+      "description": "Salary",
+      "counterparty": "City Hospital",
+      "status": "completed"
+    }
+  ]
+}

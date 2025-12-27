@@ -1,0 +1,115 @@
+{
+  "sop_rules": {
+    "A-001": {
+      "name": "Velocity Spike (Layering)",
+      "description": "Detects unusual spike in transaction velocity coupled with large inbound credit",
+      "triggers": {
+        "transaction_count": "5+",
+        "amount_threshold": 5000,
+        "time_window_hours": 48,
+        "requires_large_inbound": true
+      },
+      "decision_rules": {
+        "ESCALATE_SAR_PREP": [
+          "No prior high velocity pattern in 90-day lookback",
+          "Declared income does not support activity level"
+        ],
+        "CLOSE_FALSE_POSITIVE": [
+          "Historical pattern shows similar velocity",
+          "Declared income supports high-value activity"
+        ]
+      }
+    },
+    "A-002": {
+      "name": "Below-Threshold Structuring",
+      "description": "Detects multiple cash deposits just below reporting threshold",
+      "triggers": {
+        "deposit_count": 3,
+        "time_window_days": 7,
+        "amount_range": [9000, 9900],
+        "aggregate_threshold": 28000
+      },
+      "decision_rules": {
+        "ESCALATE_SAR_PREP": [
+          "Linked accounts confirm aggregate exceeds threshold",
+          "Geographic diversity suggests intentional structuring"
+        ],
+        "RFI_REQUEST_INFORMATION": [
+          "Deposits are geographically diverse",
+          "Appears to be legitimate business receipts"
+        ]
+      }
+    },
+    "A-003": {
+      "name": "KYC Inconsistency (Business vs Transaction)",
+      "description": "Detects transactions inconsistent with customer profile",
+      "triggers": {
+        "profile_type": "Individual/Retail",
+        "amount_threshold": 20000,
+        "mcc_codes": ["Precious Metals Trading"]
+      },
+      "occupation_whitelist": [
+        "Jeweler",
+        "Trader",
+        "Precious Metals Dealer",
+        "Goldsmith",
+        "Day Trader"
+      ],
+      "decision_rules": {
+        "CLOSE_FALSE_POSITIVE": [
+          "Occupation is in whitelist",
+          "Employer is in precious metals industry"
+        ],
+        "ESCALATE_SAR_PREP": [
+          "Occupation is NOT in whitelist",
+          "No clear business justification"
+        ]
+      }
+    },
+    "A-004": {
+      "name": "Sanctions List Hit (Minor Match)",
+      "description": "Detects potential sanctions list matches requiring verification",
+      "triggers": {
+        "similarity_threshold": 0.80,
+        "requires_verification": true
+      },
+      "high_risk_jurisdictions": [
+        "North Korea",
+        "Iran",
+        "Syria",
+        "Crimea",
+        "Cuba"
+      ],
+      "decision_rules": {
+        "ESCALATE_BLOCK_AND_SAR": [
+          "Entity ID is confirmed match",
+          "Counterparty jurisdiction is high-risk"
+        ],
+        "CLOSE_FALSE_POSITIVE": [
+          "Common name confirmed as different entity",
+          "Low-risk jurisdiction with verified legitimate business"
+        ]
+      }
+    },
+    "A-005": {
+      "name": "Dormant Account Activation",
+      "description": "Detects suspicious reactivation of dormant accounts",
+      "triggers": {
+        "dormancy_threshold_months": 12,
+        "inbound_amount_threshold": 15000,
+        "immediate_withdrawal": true
+      },
+      "decision_rules": {
+        "RFI_IVR_CALL": [
+          "KYC risk rating is Low",
+          "Customer has valid contact information"
+        ],
+        "ESCALATE_SAR_PREP": [
+          "KYC risk rating is High or Medium",
+          "Withdrawal is international",
+          "Customer is unreachable"
+        ]
+      }
+    }
+  }
+}

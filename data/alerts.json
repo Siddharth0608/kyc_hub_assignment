@@ -1,0 +1,119 @@
+{
+  "alerts": [
+    {
+      "alert_id": "A-001",
+      "scenario_code": "VELOCITY_SPIKE",
+      "scenario_name": "Velocity Spike (Layering)",
+      "subject_id": "CUST-103",
+      "transaction_details": {
+        "triggered_transactions": 6,
+        "time_window_hours": 120, 
+        "max_amount": 8300,
+        "total_volume": 39500,
+        "inbound_credit_before": true,
+        "inbound_amount": 5500,
+        "hours_before_spike": 2
+      },
+      "timestamp": "2024-12-26T10:00:00",
+      "priority": "High",
+      "status": "pending"
+    },
+    {
+      "alert_id": "A-002",
+      "scenario_code": "BELOW_THRESHOLD_STRUCTURING",
+      "scenario_name": "Below-Threshold Structuring",
+      "subject_id": "CUST-105",
+      "transaction_details": {
+        "deposit_count": 3,
+        "time_window_days": 7,
+        "deposits": [
+          {
+            "amount": 9200,
+            "date": "2024-12-18",
+            "branch": "Downtown",
+            "method": "cash"
+          },
+          {
+            "amount": 9500,
+            "date": "2024-12-21",
+            "branch": "Uptown",
+            "method": "cash"
+          },
+          {
+            "amount": 9800,
+            "date": "2024-12-24",
+            "branch": "Suburbs",
+            "method": "cash"
+          }
+        ],
+        "aggregate_amount": 28500,
+        "geographic_diversity": true
+      },
+      "timestamp": "2024-12-25T08:00:00",
+      "priority": "High",
+      "status": "pending"
+    },
+    {
+      "alert_id": "A-003",
+      "scenario_code": "KYC_INCONSISTENCY",
+      "scenario_name": "KYC Inconsistency (Business vs Transaction)",
+      "subject_id": "CUST-101",
+      "transaction_details": {
+        "amount": 20000,
+        "type": "wire_out",
+        "counterparty": "Gold Trading Corp",
+        "mcc_code": "Precious Metals Trading",
+        "date": "2024-12-26"
+      },
+      "timestamp": "2024-12-26T10:30:00",
+      "priority": "Medium",
+      "status": "pending"
+    },
+    {
+      "alert_id": "A-004",
+      "scenario_code": "SANCTIONS_LIST_HIT",
+      "scenario_name": "Sanctions List Hit (Minor Match)",
+      "subject_id": "CUST-106",
+      "transaction_details": {
+        "amount": 50000,
+        "type": "wire_out",
+        "counterparty_name": "Vietnam Exports Ltd",
+        "counterparty_country": "Vietnam",
+        "sanctions_match": {
+          "matched_name": "Vietnam Export Limited",
+          "similarity_score": 0.85,
+          "watchlist": "Internal Sanctions List",
+          "entity_id": "SAN-2547"
+        },
+        "date": "2024-12-15"
+      },
+      "timestamp": "2024-12-26T09:00:00",
+      "priority": "Critical",
+      "status": "pending"
+    },
+    {
+      "alert_id": "A-005",
+      "scenario_code": "DORMANT_ACCOUNT_ACTIVATION",
+      "scenario_name": "Dormant Account Activation",
+      "subject_id": "CUST-107",
+      "transaction_details": {
+        "dormancy_period_months": 14,
+        "last_activity_date": "2023-11-15",
+        "inbound_wire": {
+          "amount": 15000,
+          "date": "2024-12-26",
+          "source": "Unknown Sender - International"
+        },
+        "immediate_withdrawal": {
+          "amount": 14500,
+          "date": "2024-12-26",
+          "method": "ATM",
+          "location": "International - Mexico"
+        }
+      },
+      "timestamp": "2024-12-26T14:00:00",
+      "priority": "High",
+      "status": "pending"
+    }
+  ]
+}

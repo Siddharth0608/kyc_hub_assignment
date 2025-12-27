@@ -1,0 +1,13 @@
+[project]
+name = "kyc-hub"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "autogen-agentchat>=0.7.5",
+    "autogen-core>=0.7.5",
+    "autogen-ext[azure,openai]>=0.7.5",
+    "dotenv>=0.9.9",
+    "pip>=25.3",
+]
