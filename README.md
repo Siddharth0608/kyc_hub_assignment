@@ -221,6 +221,4 @@ All dependencies are automatically installed with `uv sync`
 For issues with:
 - **UV installation**: [https://docs.astral.sh/uv/](https://docs.astral.sh/uv/)
 - **Groq API**: [https://console.groq.com/docs](https://console.groq.com/docs)
-- **Project issues**: Contact the development team
-
 ---
